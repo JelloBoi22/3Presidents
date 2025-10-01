@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Science, Technology, and Nation Building</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 30px 20px;
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  animation: slideDown 1s ease;
+}
+
+h1 { margin: 0; font-size: 32px; letter-spacing: 1px; }
+header p { margin-top: 10px; font-size: 16px; color: #ddd; }
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  max-width: 1200px;
+  perspective: 1000px; /* For 3D flip effect */
+}
+
+.card {
+  width: 300px;
+  height: 420px;
+  perspective: 1000px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.card-front {
+  background: #fff;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-front img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  transition: transform 0.5s ease;
+  position: relative;
+}
+
+.card-front img::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0));
+}
+
+.card-front img:hover {
+  transform: scale(1.1);
+}
+
+.card-front h2 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+  color: #333;
+}
+
+.card-front p {
+  padding: 0 15px;
+  font-size: 14px;
+  text-align: justify;
+}
+
+.card-back {
+  background: #f4f4f4;
+  color: #000;
+  transform: rotateY(180deg);
+  padding: 20px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-y: auto;
+}
+
+.card-back ul {
+  padding-left: 20px;
+}
+
+.highlight {
+  background-color: #e0f7fa;
+  color: #00796b;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 15px;
+  font-size: 14px;
+  background: rgba(0,0,0,0.6);
+  color: #eee;
+  animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Science, Technology, and Nation Building</h1>
+  <p>Contributions of Philippine Presidents to Innovation , Research and Education</p>
+</header>
+
+<div class="cards">
+  <!-- Aquino Card -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="aquino.jpg" alt="Corazon Aquino">
+        <h2>Corazon Aquino</h2>
+        <p>Restored democracy and rebuilt institutions, emphasizing science and education.</p>
+      </div>
+      <div class="card-back">
+        <ul>
+          <li>Established the <span class="highlight">DOST</span> in 1987.</li>
+          <li>Launched the <span class="highlight">Science & Technology Master Plan (1990–2000)</span>.</li>
+          <li>Formed the <span class="highlight">Presidential Task Force for Science & Technology</span>.</li>
+          <li>Created STEM scholarship programs nationwide.</li>
+          <li>Supported the establishment of research centers and labs.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ramos Card -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="ramos.jpg" alt="Fidel Ramos">
+        <h2>Fidel Ramos</h2>
+        <p>Focused on economic growth and modernization through science and technology.</p>
+      </div>
+      <div class="card-back">
+        <ul>
+          <li>Introduced <span class="highlight">STAND</span> to align S&T with national goals.</li>
+          <li>Passed the <span class="highlight">Magna Carta for Scientists</span>.</li>
+          <li>Enacted <span class="highlight">Intellectual Property Code (RA 8293)</span>.</li>
+          <li>Expanded the <span class="highlight">Philippine Science High School System</span>.</li>
+          <li>Promoted renewable energy and environmental technology.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Estrada Card -->
+  <div class="card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="estrada.jpg" alt="Joseph Estrada">
+        <h2>Joseph Estrada</h2>
+        <p>Emphasized pro-poor technology and agricultural research.</p>
+      </div>
+      <div class="card-back">
+        <ul>
+          <li>Signed the <span class="highlight">Clean Air Act (RA 8749)</span>.</li>
+          <li>Enacted the <span class="highlight">Electronic Commerce Act (RA 8792)</span>.</li>
+          <li>Launched <span class="highlight">Lingap Para sa Mahihirap</span> tech-based livelihood projects.</li>
+          <li>Established regional food microbiology labs.</li>
+          <li>Upgraded science education via <span class="highlight">Project RISE</span>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Presented By: Florence Bea M. Baylon  BS Psych, 1 A ✨
+</footer>
+
+</body>
+</html>
